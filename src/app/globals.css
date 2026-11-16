@@ -149,6 +149,33 @@ body {
   outline-color: var(--color-stock);
 }
 
+.town-btn:focus-visible {
+  outline-color: currentColor;
+}
+
+.town-menu {
+  margin: auto;
+}
+
+.town-menu::backdrop {
+  background: color-mix(in srgb, var(--color-spruce) 60%, transparent);
+}
+
+@media (min-width: 640px) {
+  @supports (position-area: bottom) {
+    .town-menu {
+      inset: auto;
+      margin: 6px 0;
+      position-area: bottom span-right;
+      position-try-fallbacks: flip-inline, flip-block, flip-block flip-inline;
+    }
+
+    .town-menu::backdrop {
+      background: none;
+    }
+  }
+}
+
 .plane {
   transition: fill 900ms cubic-bezier(0.22, 0.8, 0.2, 1);
 }

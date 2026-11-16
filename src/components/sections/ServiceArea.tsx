@@ -1,6 +1,22 @@
+import Link from "next/link";
 import type { Texts } from "@/lib/texts";
+import { cityPages } from "@/data/city-pages";
 import { distanceBands } from "@/data/service-area";
+import { services } from "@/data/services";
+import { site } from "@/data/site";
 import { RangeRing } from "./RangeRing";
+
+function townLinks(town: string) {
+  return services.flatMap(({ slug, name }) => {
+    const href =
+      town === site.city
+        ? slug
+        : Object.keys(cityPages).find(
+            (key) => cityPages[key].service === slug && cityPages[key].city === town,
+          );
+    return href ? [{ href, name }] : [];
+  });
+}
 
 export function ServiceArea({ texts }: { texts: Texts }) {
   return (
@@ -19,15 +35,60 @@ export function ServiceArea({ texts }: { texts: Texts }) {
           <div key={band.range} className={band.tone}>
             <div className="mx-auto flex max-w-6xl items-start gap-5 px-5 py-8 sm:items-center sm:gap-10 sm:px-10">
               <RangeRing active={band.ring} />
-              <div className="flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:gap-10">
+              <div className="flex min-w-0 flex-1 flex-col gap-2 sm:flex-row sm:items-center sm:gap-10">
                 <p
                   className={`display inline-flex shrink-0 self-start px-3 py-1 text-[clamp(1.6rem,4.5vw,2.6rem)] leading-none sm:self-auto sm:px-4 ${band.stamp}`}
                 >
                   {band.range}
                 </p>
-                <p className="caption text-xs leading-relaxed sm:text-sm">
-                  {band.towns.join(" · ")}
-                </p>
+                <ul className="caption flex flex-wrap gap-x-5 text-xs sm:text-sm">
+                  {band.towns.map((town, index) => {
+                    const links = townLinks(town);
+                    const id = `town-${band.ring}-${index}`;
+                    if (!links.length) {
+                      return (
+                        <li key={town} className="py-2.5">
+                          {town}
+                        </li>
+                      );
+                    }
+                    return (
+                      <li key={town}>
+                        <button
+                          type="button"
+                          popoverTarget={id}
+                          style={{ anchorName: `--${id}` }}
+                          className="town-btn caption cursor-pointer py-2.5 underline decoration-1 underline-offset-4 hover:decoration-2"
+                        >
+                          {town}
+                        </button>
+                        <div
+                          id={id}
+                          popover="auto"
+                          style={{ positionAnchor: `--${id}` }}
+                          className="town-menu w-72 max-w-[calc(100vw-2.5rem)] border-2 border-spruce bg-stock text-spruce"
+                        >
+                          <p className="border-b-2 border-spruce px-5 py-3 text-xs">
+                            {town} · wybierz usługę
+                          </p>
+                          <ul>
+                            {links.map(({ href, name }) => (
+                              <li key={href}>
+                                <Link
+                                  href={`/${href}`}
+                                  className="display block px-5 py-3 text-2xl leading-none hover:bg-spruce hover:text-stock"
+                                >
+                                  {name}
+                                  <span className="sr-only"> {town}</span>
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
               </div>
             </div>
           </div>

@@ -41,6 +41,7 @@ export default async function ServicePage({ params }: Props) {
   const heading = `${service.name} ${cityPage?.city ?? site.city}`;
   const url = `${site.url}/${slug}`;
   const serviceUrl = `${site.url}/${serviceSlug}`;
+  const citySlug = cityPage ? slug.slice(serviceSlug.length + 1) : "";
   const nearby = Object.entries(cityPages).filter(
     ([key, item]) => item.service === serviceSlug && key !== slug,
   );
@@ -139,16 +140,21 @@ export default async function ServicePage({ params }: Props) {
                 ))}
                 {services
                   .filter((item) => item.slug !== slug)
-                  .map((item) => (
-                    <li key={item.slug}>
-                      <Link
-                        href={`/${item.slug}`}
-                        className="ink-btn border-2 border-spruce px-5 py-2 text-lg hover:bg-spruce hover:text-stock"
-                      >
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
+                  .map((item) => {
+                    const cityKey = `${item.slug}-${citySlug}`;
+                    const local = cityKey !== slug && cityPages[cityKey];
+                    return (
+                      <li key={item.slug}>
+                        <Link
+                          href={`/${local ? cityKey : item.slug}`}
+                          className="ink-btn border-2 border-spruce px-5 py-2 text-lg hover:bg-spruce hover:text-stock"
+                        >
+                          {item.name}
+                          {local ? ` ${local.city}` : ""}
+                        </Link>
+                      </li>
+                    );
+                  })}
               </ul>
             </nav>
           </div>
