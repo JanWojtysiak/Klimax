@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Texts } from "@/lib/texts";
 import { services } from "@/data/services";
 import { ServiceIcon } from "./ServiceIcon";
+import { ServiceLinks } from "./ServiceLinks";
 
 export function Services({ texts }: { texts: Texts }) {
   return (
@@ -73,6 +74,7 @@ export function Services({ texts }: { texts: Texts }) {
             {texts.servicesText}
           </p>
         </div>
+        <ServiceLinks className="mt-10" />
       </div>
     </section>
   );

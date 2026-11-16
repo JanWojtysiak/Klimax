@@ -3,6 +3,7 @@ import { ContactSection } from "@/components/contact/ContactSection";
 import { Footer } from "@/components/layout/Footer";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { FaqList, faqJsonLd } from "@/components/sections/FaqList";
+import { ServiceLinks } from "@/components/sections/ServiceLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/data/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -36,6 +37,7 @@ export default async function FaqPage() {
         <section className="relative bg-stock text-spruce grain">
           <div className="relative mx-auto max-w-6xl px-5 py-20 sm:px-10 sm:py-28">
             <FaqList items={faq} />
+            <ServiceLinks className="mt-16" />
           </div>
         </section>
 
