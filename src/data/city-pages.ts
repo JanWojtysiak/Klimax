@@ -862,6 +862,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "Rekuperację najłatwiej zrobić w nowym domu, przed tynkami i wylewkami. Dojeżdżamy na budowy w Świdnicy i okolicznych wsiach: Witoszowie, Pszennie, Słotwinie, Komorowie i Bystrzycy Górnej.",
       "W sezonie grzewczym powietrze w Świdnicy bywa zanieczyszczone dymem z domowych pieców. Rekuperator filtruje powietrze nawiewane do domu, więc okna mogą zostać zamknięte.",
+      "W nowych domach w Kraszowicach, Witoszowie i Pszennie kanały rekuperacji planujemy razem z elektryką, wod-kan i ogrzewaniem podłogowym. Robi je jedna firma, więc instalacje mijają się w stropie bez kolizji.",
+      "W domach już zamieszkanych centralę stawiamy zwykle na poddaszu, a kanały prowadzimy w ociepleniu stropu albo w zabudowie z płyt g-k, bez kucia ścian.",
     ],
     faq: [
       {
@@ -873,6 +875,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Czy przy rekuperacji można otwierać okna?",
         answer:
           "Można, ale nie trzeba. Przy otwartych oknach powietrze omija wymiennik, więc zimą ucieka ciepło, a do domu wpada powietrze bez filtrowania.",
+      },
+      {
+        question: "Dom z pompą ciepła pod Świdnicą: czy dokładać rekuperację?",
+        answer:
+          "Warto. Szczelny dom z rekuperacją traci mniej ciepła przez wentylację, więc pompa może mieć mniejszą moc i zużywa mniej prądu. Obie instalacje najlepiej zaprojektować razem.",
+      },
+      {
+        question: "Gdzie postawić centralę rekuperacyjną?",
+        answer:
+          "W kotłowni, pomieszczeniu gospodarczym albo na ogrzewanym poddaszu. Na nieogrzewanym poddaszu centralę i kanały trzeba dobrze zaizolować, żeby nie skraplała się na nich woda.",
       },
     ],
   },
@@ -886,6 +898,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "Wałbrzych leży w kotlinie otoczonej górami i w sezonie grzewczym dym z pieców długo utrzymuje się nad miastem. Rekuperator nawiewa do domu powietrze przefiltrowane, bez otwierania okien.",
       "W górskim klimacie sezon grzewczy trwa dłużej, więc odzysk ciepła z wentylacji daje więcej niż na nizinach. Dojeżdżamy do wszystkich dzielnic oraz do Szczawna-Zdroju, Jedliny-Zdroju i Boguszowa-Gorc.",
+      "W Lubiechowie, Kozicach, Konradowie i na Szczawienku montujemy rekuperację w nowych i modernizowanych domach jednorodzinnych. Kanały prowadzimy w stropie albo na poddaszu, zależnie od etapu budowy.",
+      "Na wyżej położonych osiedlach, takich jak Podgórze i Rusinowa, zimą bywa mroźno i wietrznie. Czerpnię umieszczamy po stronie osłoniętej od wiatru, a centralę dobieramy z zabezpieczeniem przed zamarzaniem wymiennika.",
     ],
     faq: [
       {
@@ -897,6 +911,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Czy rekuperacja jest głośna?",
         answer:
           "Dobrze zaprojektowana instalacja jest w pokojach prawie niesłyszalna. O hałasie decydują średnice kanałów, tłumiki i prędkość powietrza, a także miejsce, w którym stoi centrala: najlepiej w kotłowni, pomieszczeniu gospodarczym albo na poddaszu.",
+      },
+      {
+        question: "Czy rekuperator zamarza przy wałbrzyskich mrozach?",
+        answer:
+          "Przy silnym mrozie wilgoć z powietrza wywiewanego może zamarzać w wymienniku. Dlatego centrale mają zabezpieczenie, na przykład nagrzewnicę wstępną albo automatyczne ograniczenie nawiewu. Dobieramy je do warunków, w jakich stoi dom.",
+      },
+      {
+        question: "Czy rekuperację da się zrobić w mieszkaniu w kamienicy?",
+        answer:
+          "W pojedynczym mieszkaniu można zamontować małą centralę albo rekuperatory ścienne. Otwory w elewacji wymagają jednak zgody wspólnoty lub zarządcy. Pełna instalacja z kanałami ma sens przy generalnym remoncie.",
       },
     ],
   },
@@ -910,6 +934,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W kamienicach w centrum Świdnicy i w starszych blokach często pracują jeszcze instalacje aluminiowe, bez przewodu ochronnego. Przy remoncie mieszkania warto wymienić je w całości, razem z rozdzielnicą.",
       "W domach jednorodzinnych przygotowujemy też zasilanie pod pompę ciepła, klimatyzację, rekuperację i płytę indukcyjną.",
+      "W blokach na Osiedlu Młodych i Zawiszowie nowe obwody i rozdzielnicę robimy przed gładziami i podłogami, żeby nie kuć ścian drugi raz.",
+      "W nowych domach w Kraszowicach i okolicznych wsiach zostawiamy zapas w rozdzielnicy na urządzenia, które pojawią się później, na przykład pompę ciepła, fotowoltaikę albo ładowarkę samochodu.",
     ],
     faq: [
       {
@@ -921,6 +947,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Remont mieszkania w bloku: czy wymieniać całą instalację?",
         answer:
           "Jeśli przewody są aluminiowe, a gniazda nie mają bolca ochronnego, najlepiej wymienić całość przy okazji remontu, zanim pojawią się nowe tynki i podłogi. Nowa instalacja ma osobne obwody dla kuchni i łazienki oraz wyłącznik różnicowoprądowy.",
+      },
+      {
+        question: "Kto jest operatorem sieci elektrycznej w Świdnicy?",
+        answer:
+          "Tauron Dystrybucja. Do niego składa się wniosek o zwiększenie mocy przyłączeniowej albo przejście z jednej fazy na trzy. Pomagamy ustalić, jakiej mocy potrzeba po montażu pompy ciepła, klimatyzacji czy płyty indukcyjnej.",
+      },
+      {
+        question: "Ile trwa wymiana instalacji elektrycznej w mieszkaniu?",
+        answer:
+          "W typowym mieszkaniu w bloku zwykle kilka dni roboczych: bruzdy, nowe przewody, puszki i rozdzielnica. Dokładny czas zależy od metrażu i liczby obwodów.",
       },
     ],
   },
@@ -934,6 +970,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W wałbrzyskich kamienicach, na przykład w Śródmieściu, na Nowym Mieście, Białym Kamieniu i Sobięcinie, instalacje mają często kilkadziesiąt lat: aluminiowe przewody, bezpieczniki topikowe i za mało obwodów.",
       "Kto przechodzi z pieca na ogrzewanie elektryczne, klimatyzator albo pompę ciepła, często musi zwiększyć moc przyłączeniową i przejść z jednej fazy na trzy. Sprawdzamy to przed montażem.",
+      "W blokach na Podzamczu i Piaskowej Górze instalacje bywają aluminiowe, bez osobnych obwodów dla kuchni i łazienki. Przy remoncie mieszkania wymieniamy je razem z rozdzielnicą.",
+      "W domach w Lubiechowie, Kozicach i Konradowie przygotowujemy zasilanie pod pompę ciepła, klimatyzację i rekuperację, więc elektrykę i urządzenia robi jedna firma.",
     ],
     faq: [
       {
@@ -945,6 +983,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Mieszkanie w kamienicy ma jedną fazę. Czy to wystarczy?",
         answer:
           "Do oświetlenia i zwykłych gniazd tak. Płyta indukcyjna, przepływowy podgrzewacz wody czy ogrzewanie elektryczne zwykle wymagają zasilania trójfazowego i większej mocy przyłączeniowej. Wniosek o jej zwiększenie składa się do operatora sieci, w Wałbrzychu to Tauron Dystrybucja.",
+      },
+      {
+        question: "Bezpieczniki topikowe w kamienicy: czy trzeba je wymieniać?",
+        answer:
+          "Warto. Wyłączniki nadprądowe działają pewniej i nie trzeba ich wymieniać po zadziałaniu. Przy okazji dokłada się wyłącznik różnicowoprądowy, którego w starych instalacjach zwykle nie ma.",
+      },
+      {
+        question: "Kamienica: kto odpowiada za przewody do licznika?",
+        answer:
+          "Instalacja za licznikiem należy do właściciela mieszkania. Wewnętrzna linia zasilająca, czyli przewody od złącza budynku do licznika, jest częścią wspólną i jej wymianę uzgadnia się z zarządcą albo wspólnotą. Przy zwiększeniu mocy często trzeba wymienić także ją.",
       },
     ],
   },
@@ -958,6 +1006,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W kamienicach i starszych blokach w Świdnicy wciąż spotyka się stalowe rury wodne i żeliwną kanalizację. Przy remoncie łazienki lub kuchni wymieniamy je na nowe, zanim znikną pod płytkami.",
       "W nowych domach w Świdnicy i okolicznych wsiach rozprowadzamy wodę i kanalizację razem z ogrzewaniem podłogowym i podłączeniem pompy ciepła.",
+      "W blokach na Osiedlu Młodych i Zawiszowie przy remoncie łazienki wymieniamy rury od zaworów przy pionie do baterii oraz podejścia kanalizacyjne, zanim pojawią się nowe płytki.",
+      "Przy wymianie rur montujemy osobne zawory dla łazienki i kuchni, żeby przy awarii nie zakręcać wody w całym mieszkaniu.",
     ],
     faq: [
       {
@@ -969,6 +1019,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Remont łazienki w bloku: co z pionami?",
         answer:
           "Rury w mieszkaniu, za zaworami i wodomierzami, należą do właściciela i można je wymienić we własnym zakresie. Piony wodne i kanalizacyjne to część wspólna budynku: ich wymianę trzeba uzgodnić z zarządcą, czyli spółdzielnią lub wspólnotą.",
+      },
+      {
+        question: "Czy wymiana rur w mieszkaniu wymaga zgody spółdzielni?",
+        answer:
+          "Wymiana instalacji za zaworami i wodomierzami zwykle nie wymaga zgody, ale warto zgłosić prace zarządcy, bo przy podłączeniu trzeba na chwilę zakręcić wodę w pionie. Każda ingerencja w pion wymaga uzgodnienia.",
+      },
+      {
+        question: "Ile trwa wymiana instalacji wod-kan w łazience?",
+        answer:
+          "Same rury w łazience to zwykle 1–3 dni robocze. Do tego dochodzi próba szczelności, którą robimy, zanim instalacja zniknie pod płytkami.",
       },
     ],
   },
@@ -982,6 +1042,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W przedwojennych kamienicach Wałbrzycha stalowe rury są często zarośnięte kamieniem i rdzą, przez co spada ciśnienie wody. Wymieniamy je na rury, które nie rdzewieją.",
       "Wałbrzych leży na wzgórzach i ciśnienie wody w sieci różni się między dzielnicami. Gdy jest za wysokie, za wodomierzem montuje się reduktor, który chroni armaturę, pralkę i zmywarkę.",
+      "W blokach na Podzamczu i Piaskowej Górze przy remoncie łazienki wymieniamy rury od zaworów przy pionie do baterii oraz podejścia kanalizacyjne, zanim pojawią się nowe płytki.",
+      "W domach w Lubiechowie, Kozicach, Konradowie i na Szczawienku robimy nowe instalacje i wymiany starych, razem z podłączeniem pompy ciepła i zasobnika ciepłej wody.",
     ],
     faq: [
       {
@@ -993,6 +1055,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Słabe ciśnienie wody w starym mieszkaniu: co jest przyczyną?",
         answer:
           "Najczęściej zarośnięte stalowe rury w mieszkaniu albo w pionie. Jeśli po wymianie instalacji w mieszkaniu ciśnienie dalej jest słabe, problem leży w pionie lub przyłączu, czyli po stronie zarządcy budynku.",
+      },
+      {
+        question: "Czy w Wałbrzychu potrzebny jest reduktor ciśnienia?",
+        answer:
+          "To zależy od dzielnicy i położenia budynku. Jeśli ciśnienie przed kranem przekracza 6 barów, reduktor jest potrzebny. Sprawdzamy je manometrem przed montażem armatury.",
+      },
+      {
+        question: "Rdzawa woda w kamienicy: wina mieszkania czy pionu?",
+        answer:
+          "Jeśli rdzawa woda leci z jednego kranu, winna jest zwykle rura w mieszkaniu. Jeśli ze wszystkich kranów i u sąsiadów też, problem leży w pionie albo w instalacji budynku i zgłasza się go zarządcy.",
       },
     ],
   },
@@ -1006,6 +1078,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W nowych domach w Świdnicy i okolicznych wsiach podłogówka zwykle pracuje z pompą ciepła. Wykonujemy jedno i drugie, więc instalacja jest od początku liczona jako całość.",
       "W starszych domach podłogówkę robi się przy generalnym remoncie, często tylko na parterze albo w łazienkach i kuchni, a na piętrze zostają grzejniki.",
+      "Świdnica leży na równinie, gdzie zimy są łagodniejsze niż w górach. Dobrze zaprojektowana podłogówka z pompą ciepła pracuje tu na niskiej temperaturze wody przez większą część sezonu.",
+      "Na budowach w Kraszowicach, Witoszowie, Pszennie i Słotwinie pętle układamy po tynkach, a przed wylewkami, z rozdzielaczem w szafce na każdej kondygnacji.",
     ],
     faq: [
       {
@@ -1017,6 +1091,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Czy podłogówkę i grzejniki można połączyć w jednym domu?",
         answer:
           "Tak. Podłogówka pracuje na niższej temperaturze wody niż grzejniki, więc potrzebny jest osobny obieg z zaworem mieszającym albo grzejniki dobrane do niskiej temperatury.",
+      },
+      {
+        question: "Czy podłogówkę można zrobić tylko w łazience?",
+        answer:
+          "Tak, na przykład podczas remontu łazienki albo kuchni. Pętlę podłącza się wtedy do istniejącej instalacji przez zestaw mieszający, który obniża temperaturę wody z kotła.",
+      },
+      {
+        question: "Czy każdy pokój może mieć własną temperaturę?",
+        answer:
+          "Tak. Na rozdzielaczu montuje się siłowniki, a w pokojach termostaty, które otwierają i zamykają pętle danego pomieszczenia.",
       },
     ],
   },
@@ -1030,6 +1114,8 @@ export const cityPages: Record<string, CityPage> = {
     local: [
       "W Wałbrzychu sezon grzewczy jest dłuższy niż na nizinach, więc tym bardziej liczy się niska temperatura zasilania podłogówki, zwłaszcza przy pompie ciepła.",
       "W remontowanych kamienicach i starszych domach trzeba sprawdzić dwie rzeczy: nośność stropu i wysokość, jaką zabierze nowa podłoga. Na stropach drewnianych stosuje się lekkie systemy suche zamiast tradycyjnej wylewki.",
+      "W domach w Lubiechowie, Kozicach, Konradowie i na Szczawienku często łączymy podłogówkę na parterze z grzejnikami na piętrze, zwłaszcza przy remoncie.",
+      "Na wyżej położonych osiedlach, takich jak Podgórze i Rusinowa, liczymy straty ciepła każdego pomieszczenia osobno i zagęszczamy rury przy ścianach zewnętrznych i dużych oknach.",
     ],
     faq: [
       {
@@ -1041,6 +1127,16 @@ export const cityPages: Record<string, CityPage> = {
         question: "Ile wysokości zabiera ogrzewanie podłogowe?",
         answer:
           "Tradycyjny układ z izolacją i wylewką to zwykle kilkanaście centymetrów. Systemy suche i cienkowarstwowe mieszczą się w kilku centymetrach, dlatego stosuje się je przy remontach.",
+      },
+      {
+        question: "Czy podłogówka wystarczy na wałbrzyską zimę?",
+        answer:
+          "W dobrze ocieplonym domu tak. Moc podłogówki zależy od rozstawu rur, temperatury wody i powierzchni podłogi, dlatego liczymy ją dla każdego pomieszczenia. W słabo ocieplonym budynku czasem trzeba dołożyć grzejnik w najzimniejszym pokoju.",
+      },
+      {
+        question: "Podłogówka na drewnianym stropie w kamienicy: czy to możliwe?",
+        answer:
+          "Tak, w systemie suchym: rury układa się w płytach z rowkami, bez mokrej wylewki. Taki układ jest lżejszy i niższy, ale trzeba sprawdzić nośność stropu i dobrać posadzkę dopuszczoną na ogrzewanie podłogowe.",
       },
     ],
   },
