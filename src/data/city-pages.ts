@@ -233,6 +233,222 @@ export const cityPages: Record<string, CityPage> = {
       },
     ],
   },
+  "klimatyzacja-dobromierz": {
+    service: "klimatyzacja",
+    city: "Dobromierz",
+    title: "Klimatyzacja Dobromierz – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Dobromierzu i wsiach gminy: Roztoka, Pietrzyków, Bronów, Jugowa. Certyfikat F-Gaz, 25 lat doświadczenia. Dojazd 10–20 km.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Dobromierzu i we wsiach gminy Dobromierz. Gmina leży w strefie 10–20 km od naszej siedziby w Świebodzicach, na północny zachód od miasta.",
+    local: [
+      "Gmina Dobromierz jest wiejska, więc klimatyzację montujemy tu głównie w domach jednorodzinnych. Jednostkę zewnętrzną stawiamy na gruncie albo na wspornikach przy ścianie od ogrodu, z dala od okien sypialni, a trasę instalacji prowadzimy możliwie krótko.",
+      "Dojeżdżamy do Dobromierza i do wszystkich wsi gminy: Borowa, Bronowa, Czernicy, Dzierzkowa, Gniewkowa, Jaskulina, Jugowej, Kłaczyny, Pietrzykowa, Roztoki i Szymanowa.",
+      "W domach z poddaszem użytkowym latem najcieplej jest w sypialniach na górze, bo nagrzewa się dach. Tam klimatyzator daje najwięcej, a przy kilku pokojach na poddaszu sprawdza się multisplit z jedną jednostką zewnętrzną.",
+      "W starych domach i dawnych zabudowaniach gospodarczych z grubymi murami ściany długo trzymają chłód, ale po kilku upalnych dniach także one się nagrzewają. Moc klimatyzatora dobieramy wtedy do kubatury pomieszczenia i strony świata, a nie tylko do metrażu.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Dobromierza?",
+        answer:
+          "Tak. Dobromierz leży w strefie 10–20 km od siedziby w Świebodzicach. Dojeżdżamy do wszystkich wsi gminy, a także do pobliskiego Strzegomia i Bolkowa.",
+      },
+      {
+        question: "Dom na wsi w gminie Dobromierz: czy montaż klimatyzacji wymaga pozwolenia?",
+        answer:
+          "Zwykły klimatyzator split na domu jednorodzinnym nie wymaga pozwolenia na budowę ani zgłoszenia. Wyjątkiem są budynki wpisane do rejestru zabytków lub położone na obszarze objętym ochroną konserwatorską.",
+      },
+      {
+        question: "Poddasze w domu: jeden klimatyzator czy kilka?",
+        answer:
+          "Jeden klimatyzator dobrze chłodzi pomieszczenie, w którym wisi. Jeśli na poddaszu są dwie lub trzy sypialnie, lepszy jest multisplit: każdy pokój ma własną jednostkę wewnętrzną i pilot, a na elewacji wisi jedno urządzenie.",
+      },
+      {
+        question: "Czy klimatyzatorem można dogrzewać dom?",
+        answer:
+          "Tak. Klimatyzator z funkcją grzania ogrzewa pomieszczenia wiosną i jesienią taniej niż grzejnik elektryczny, więc rzadziej trzeba palić w piecu. Zimą w nieocieplonym domu zwykle sprawdza się jako dogrzewanie, a nie jedyne źródło ciepła.",
+      },
+    ],
+  },
+  "klimatyzacja-bolkow": {
+    service: "klimatyzacja",
+    city: "Bolków",
+    title: "Klimatyzacja Bolków – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Bolkowie i wsiach gminy: domy, mieszkania w blokach i kamienice przy rynku. Certyfikat F-Gaz, 25 lat doświadczenia.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Bolkowie i okolicznych wsiach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Centrum Bolkowa z rynkiem i kamienicami leży u stóp zamku. Jeśli kamienica jest wpisana do rejestru zabytków albo stoi na obszarze objętym ochroną konserwatorską, jednostka zewnętrzna na elewacji wymaga zgody konserwatora zabytków. Najmniej problemów sprawia montaż od podwórza.",
+      "W blokach i budynkach wielorodzinnych w Bolkowie jednostka zewnętrzna trafia zwykle na balkon albo elewację. To część wspólna budynku, więc przed montażem potrzebna jest zgoda spółdzielni lub wspólnoty.",
+      "Dojeżdżamy też do wsi gminy Bolków, między innymi do Kaczorowa, Świn, Płoniny, Wierzchosławic i Lipy. W domach jednorodzinnych jednostkę zewnętrzną ustawiamy na gruncie lub na wspornikach od strony ogrodu.",
+      "W kamienicach przy rynku mieszkania mają często wysokie sufity. Powietrza do schłodzenia jest więcej, więc moc klimatyzatora liczymy z kubatury, a nie tylko z metrażu.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Bolkowa?",
+        answer:
+          "Tak. Bolków leży w strefie 20–30 km od siedziby w Świebodzicach. Po drodze mamy Dobromierz, do którego także dojeżdżamy.",
+      },
+      {
+        question: "Kamienica przy rynku w Bolkowie: jakie zgody są potrzebne?",
+        answer:
+          "Zawsze zgoda wspólnoty, bo elewacja to część wspólna budynku. Jeśli kamienica jest w rejestrze zabytków, jednostka zewnętrzna wymaga dodatkowo pozwolenia konserwatora zabytków. Zgody warto załatwić przed zakupem urządzenia.",
+      },
+      {
+        question: "Mieszkanie w Bolkowie bez balkonu: gdzie zamontować jednostkę zewnętrzną?",
+        answer:
+          "Na wspornikach na elewacji, o ile zgodzi się na to zarządca budynku. W starszej zabudowie lepszym miejscem jest zwykle ściana od podwórza niż od ulicy.",
+      },
+      {
+        question: "Dom we wsi pod Bolkowem: ile trwa montaż klimatyzacji?",
+        answer:
+          "Montaż jednego klimatyzatora split zajmuje zwykle jeden dzień. Multisplit na kilka pokoi to najczęściej jeden do dwóch dni, zależnie od długości tras i liczby przewiertów.",
+      },
+    ],
+  },
+  "klimatyzacja-boguszow-gorce": {
+    service: "klimatyzacja",
+    city: "Boguszów-Gorce",
+    title: "Klimatyzacja Boguszów-Gorce – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Boguszowie-Gorcach: Boguszów, Gorce, Kuźnice Świdnickie, Stary Lesieniec. Klimatyzatory z grzaniem, certyfikat F-Gaz.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Boguszowie-Gorcach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach, za Wałbrzychem.",
+    local: [
+      "Boguszów-Gorce leży wysoko w Górach Wałbrzyskich, pod Chełmcem i Dzikowcem. Lato jest tu chłodniejsze niż w Świdnicy, dlatego wielu klientów wybiera klimatyzator przede wszystkim do grzania wiosną i jesienią, a chłodzenie traktuje jako dodatek na upały.",
+      "W blokach w Boguszowie i Gorcach jednostka zewnętrzna trafia zwykle na balkon albo elewację. Przed montażem potrzebna jest zgoda spółdzielni lub wspólnoty.",
+      "W domach na stokach, w Kuźnicach Świdnickich i Starym Lesieńcu, zimą leży więcej śniegu. Jednostkę zewnętrzną montujemy na wspornikach powyżej pokrywy śnieżnej, najlepiej pod okapem, żeby śnieg nie zasypał wymiennika.",
+      "W wielu starszych domach i kamienicach w Boguszowie-Gorcach nadal grzeje się piecami. Klimatyzator z funkcją grzania pozwala rzadziej w nich palić w chłodne dni poza sezonem.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Boguszowa-Gorc?",
+        answer:
+          "Tak, do wszystkich dzielnic: Boguszowa, Gorc, Kuźnic Świdnickich i Starego Lesieńca. Miasto leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do Wałbrzycha i Jedliny-Zdroju.",
+      },
+      {
+        question: "Czy klimatyzator grzeje przy mrozie?",
+        answer:
+          "Tak. Nowoczesne klimatyzatory z pompą ciepła grzeją przy kilkunastu stopniach mrozu, a modele przeznaczone do grzania nawet przy -25°C. Im zimniej na zewnątrz, tym niższa sprawność, dlatego w Boguszowie-Gorcach dobieramy urządzenie z myślą o pracy zimą.",
+      },
+      {
+        question: "Gdzie postawić jednostkę zewnętrzną, żeby nie zasypał jej śnieg?",
+        answer:
+          "Na wspornikach na ścianie, kilkadziesiąt centymetrów nad spodziewaną pokrywą śnieżną, najlepiej pod okapem dachu. Ważny jest też odpływ skroplin: zimą przy grzaniu woda spływa z jednostki i nie może zamarzać na chodniku.",
+      },
+      {
+        question: "Blok w Boguszowie-Gorcach: kto wydaje zgodę na montaż?",
+        answer:
+          "Zarządca budynku, czyli spółdzielnia mieszkaniowa albo wspólnota. Zwykle składa się pisemny wniosek z opisem miejsca montażu i odprowadzenia skroplin. Warto zapytać o zasady przed zakupem urządzenia.",
+      },
+    ],
+  },
+  "klimatyzacja-jedlina-zdroj": {
+    service: "klimatyzacja",
+    city: "Jedlina-Zdrój",
+    title: "Klimatyzacja Jedlina-Zdrój – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Jedlinie-Zdroju: domy, mieszkania, wille i pensjonaty. Ciche jednostki, certyfikat F-Gaz, 25 lat doświadczenia. Dojazd 20–30 km.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Jedlinie-Zdroju. Uzdrowisko leży w strefie 20–30 km od naszej siedziby w Świebodzicach, za Wałbrzychem.",
+    local: [
+      "Jedlina-Zdrój to uzdrowisko na styku Gór Wałbrzyskich i Gór Sowich, z willami, pensjonatami i starszymi kamienicami. Jeśli budynek jest wpisany do rejestru zabytków albo stoi na obszarze objętym ochroną konserwatorską, jednostka zewnętrzna na elewacji może wymagać zgody konserwatora zabytków.",
+      "W uzdrowisku liczy się cisza, dlatego zwracamy uwagę na głośność jednostki zewnętrznej i jej odległość od okien sąsiadów. Najlepiej sprawdza się miejsce od podwórza, na gruncie albo na niskim wsporniku.",
+      "W pensjonatach i apartamentach na wynajem wygodny jest multisplit: do jednej jednostki zewnętrznej podłącza się kilka wewnętrznych, a każdy pokój ma własną temperaturę.",
+      "Jedlina-Zdrój leży wysoko, więc lato jest tu krótsze niż na nizinach. Klimatyzator z funkcją grzania pracuje przez większą część roku: chłodzi w upały i dogrzewa wiosną i jesienią.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Jedliny-Zdroju?",
+        answer:
+          "Tak. Jedlina-Zdrój leży w strefie 20–30 km od siedziby w Świebodzicach. Jedziemy przez Wałbrzych, do którego także dojeżdżamy, podobnie jak do Boguszowa-Gorc.",
+      },
+      {
+        question: "Pensjonat w Jedlinie-Zdroju: jaka klimatyzacja do kilku pokoi?",
+        answer:
+          "Najczęściej multisplit albo kilka osobnych splitów. Multisplit ogranicza liczbę urządzeń na elewacji, a osobne splity dają niezależność: awaria jednego nie wyłącza pozostałych pokoi.",
+      },
+      {
+        question: "Zabytkowa willa w Jedlinie-Zdroju: czy potrzebna jest zgoda konserwatora?",
+        answer:
+          "Jeśli budynek jest w rejestrze zabytków, jednostka zewnętrzna na elewacji lub dachu wymaga pozwolenia konserwatora. Zanim zamówisz urządzenie, sprawdź status budynku w urzędzie miasta. Najmniej problemów sprawia ustawienie jednostki na gruncie za budynkiem.",
+      },
+      {
+        question: "Jak głośna jest jednostka zewnętrzna?",
+        answer:
+          "Typowa jednostka zewnętrzna splitu ma kilkadziesiąt decybeli, mniej więcej tyle co spokojna rozmowa. Głośność zależy od modelu i obciążenia, dlatego w uzdrowisku wybieramy ciche urządzenia i miejsce z dala od okien sypialni.",
+      },
+    ],
+  },
+  "klimatyzacja-marcinowice": {
+    service: "klimatyzacja",
+    city: "Marcinowice",
+    title: "Klimatyzacja Marcinowice – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Marcinowicach i wsiach gminy: Wiry, Zebrzydów, Szczepanów, Krasków, Strzelce. Certyfikat F-Gaz, 25 lat doświadczenia.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Marcinowicach i we wsiach gminy Marcinowice. Gmina leży między Świdnicą a Ślężą, w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "W gminie Marcinowice przybywa nowych domów jednorodzinnych. Klimatyzację najlepiej zaplanować jeszcze na budowie: rury chłodnicze i odpływ skroplin chowa się wtedy w ścianach przed tynkami, a na elewacji nie ma żadnych korytek.",
+      "Gmina leży na równinie, gdzie latem bywa gorąco. Najmocniej nagrzewają się pokoje z dużymi przeszkleniami na południe i zachód oraz sypialnie na poddaszu.",
+      "Dojeżdżamy do Marcinowic i do wsi gminy, między innymi do Wir, Zebrzydowa, Szczepanowa, Kraskowa, Strzelec, Mysłakowa, Gruszowa, Kątek, Białej, Gola Świdnickiej i Tworzyjanowa.",
+      "W domu z kilkoma pokojami do chłodzenia sprawdza się multisplit: jedna jednostka zewnętrzna obsługuje kilka wewnętrznych, więc przy domu stoi jedno urządzenie zamiast kilku.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Marcinowic?",
+        answer:
+          "Tak. Marcinowice leżą w strefie 20–30 km od siedziby w Świebodzicach. Jedziemy przez Świdnicę, do której także dojeżdżamy, podobnie jak do Żarowa.",
+      },
+      {
+        question: "Budowa domu w gminie Marcinowice: kiedy przygotować klimatyzację?",
+        answer:
+          "Najlepiej przed tynkami. Wtedy układamy w ścianach instalację podtynkową: rury chłodnicze, przewód zasilający i odpływ skroplin. Same urządzenia można zamontować później, nawet po wprowadzeniu się.",
+      },
+      {
+        question: "Duże okna na południe: jaka moc klimatyzatora?",
+        answer:
+          "Przelicznik 0,1 kW na 1 m² przy dużych przeszkleniach od południa lub zachodu zwykle nie wystarcza. Moc dobieramy z zapasem, licząc powierzchnię okien, ocieplenie i to, czy pokój jest na poddaszu.",
+      },
+      {
+        question: "Czy montaż klimatyzacji na domu wymaga pozwolenia?",
+        answer:
+          "Zwykły klimatyzator split na domu jednorodzinnym nie wymaga pozwolenia na budowę ani zgłoszenia. Trzeba tylko zadbać o to, żeby hałas jednostki zewnętrznej nie przekraczał norm na granicy działki.",
+      },
+    ],
+  },
+  "klimatyzacja-kamienna-gora": {
+    service: "klimatyzacja",
+    city: "Kamienna Góra",
+    title: "Klimatyzacja Kamienna Góra – montaż i serwis | Klimax",
+    description:
+      "Montaż i przeglądy klimatyzacji w Kamiennej Górze i okolicy: bloki, kamienice i domy, także Krzeszów i Pisarzowice. Certyfikat F-Gaz, 25 lat doświadczenia.",
+    lead: "Montujemy klimatyzację i robimy jej przeglądy w Kamiennej Górze i okolicznych wsiach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "W blokach w Kamiennej Górze jednostka zewnętrzna trafia zwykle na balkon albo elewację. To część wspólna budynku, więc przed montażem potrzebna jest zgoda spółdzielni lub wspólnoty.",
+      "W kamienicach w centrum miasta, w pobliżu rynku, warto sprawdzić, czy budynek jest objęty ochroną konserwatorską. Jeśli tak, jednostka zewnętrzna na elewacji może wymagać zgody konserwatora zabytków, a najlepszym miejscem jest zwykle ściana od podwórza.",
+      "Kamienna Góra leży w kotlinie nad Bobrem, otoczonej górami. Zimy są tu chłodniejsze niż na Przedgórzu Sudeckim, więc wybieramy klimatyzatory, które dobrze grzeją także przy mrozie.",
+      "Dojeżdżamy też do wsi gminy Kamienna Góra, między innymi do Krzeszowa, Pisarzowic, Czadrowa, Jawiszowa, Olszyn i Raszowa. W domach jednorodzinnych jednostkę zewnętrzną stawiamy na gruncie lub na wspornikach od strony ogrodu.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Kamiennej Góry?",
+        answer:
+          "Tak. Kamienna Góra leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do okolicznych wsi, między innymi do Krzeszowa i Pisarzowic, oraz do Bolkowa.",
+      },
+      {
+        question: "Krzeszów: czy przy domu obok opactwa potrzebna jest zgoda konserwatora?",
+        answer:
+          "Zespół klasztorny w Krzeszowie jest zabytkiem, a okoliczna zabudowa może leżeć na obszarze objętym ochroną. Zanim zamówisz urządzenie, sprawdź w urzędzie gminy, czy budynek lub działka podlega ochronie konserwatorskiej.",
+      },
+      {
+        question: "Czy klimatyzator ogrzeje mieszkanie w Kamiennej Górze?",
+        answer:
+          "Wiosną i jesienią tak, i to taniej niż grzejnik elektryczny. W mrozy w nieocieplonym budynku sprawdza się raczej jako dogrzewanie. Do grzania wybieramy modele, które zachowują moc przy niskich temperaturach.",
+      },
+      {
+        question: "Blok w Kamiennej Górze: kto wydaje zgodę na montaż?",
+        answer:
+          "Spółdzielnia mieszkaniowa albo wspólnota, która zarządza budynkiem. Zwykle wystarczy pisemny wniosek z opisem miejsca montażu i odprowadzenia skroplin, ale każdy zarządca ma własne zasady.",
+      },
+    ],
+  },
   "pompy-ciepla-swidnica": {
     service: "pompy-ciepla",
     city: "Świdnica",
@@ -446,6 +662,193 @@ export const cityPages: Record<string, CityPage> = {
         question: "Dom na wsi w gminie Żarów: gdzie postawić jednostkę zewnętrzną?",
         answer:
           "Najlepiej na fundamencie lub wspornikach przy ścianie od ogrodu, z dala od okien sypialni i od drogi. Lokalizację ustalamy na miejscu, bo od niej zależy poziom hałasu na granicy działki.",
+      },
+    ],
+  },
+  "pompy-ciepla-dobromierz": {
+    service: "pompy-ciepla",
+    city: "Dobromierz",
+    title: "Pompy ciepła Dobromierz – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Dobromierzu i wsiach gminy. Wymiana starych kotłów, uprawnienia F-Gaz i SEP, 25 lat doświadczenia. Dojazd 10–20 km.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Dobromierzu i we wsiach gminy Dobromierz. Gmina leży w strefie 10–20 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "W wielu domach w gminie Dobromierz pracują jeszcze kotły na węgiel lub drewno. Uchwała antysmogowa dla Dolnego Śląska od 1 lipca 2028 r. zakaże używania kotłów klasy 3 i 4, więc wymianę warto zaplanować wcześniej.",
+      "W większości wsi gminy nie ma sieci gazowej, dlatego pompę ciepła porównujemy z obecnym ogrzewaniem: węglem, drewnem, olejem albo gazem z butli. Pompa nie wymaga dowozu opału ani komina.",
+      "Dojeżdżamy do Dobromierza i do wszystkich wsi gminy: Borowa, Bronowa, Czernicy, Dzierzkowa, Gniewkowa, Jaskulina, Jugowej, Kłaczyny, Pietrzykowa, Roztoki i Szymanowa.",
+      "W starych domach z grubymi murami najpierw liczymy straty ciepła przez ściany, dach i okna. Od nich zależy moc pompy i to, czy obecne grzejniki wystarczą przy niższej temperaturze wody.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Dobromierza z montażem i serwisem?",
+        answer:
+          "Tak. Dobromierz leży w strefie 10–20 km od siedziby w Świebodzicach. Montujemy i serwisujemy pompy także w Strzegomiu i Bolkowie.",
+      },
+      {
+        question: "Dom na wsi bez gazu: czy pompa ciepła wystarczy jako jedyne ogrzewanie?",
+        answer:
+          "Tak, jeśli moc jest dobrana do zapotrzebowania budynku na ciepło. Pompa ogrzewa dom i przygotowuje ciepłą wodę przez cały rok, bez kotłowni na opał i bez komina.",
+      },
+      {
+        question: "Stary kocioł na węgiel w gminie Dobromierz: do kiedy można go używać?",
+        answer:
+          "Kotłów pozaklasowych nie wolno na Dolnym Śląsku używać od 1 lipca 2024 r. Kotły klasy 3 i 4 można eksploatować do 30 czerwca 2028 r. Klasę kotła podaje tabliczka znamionowa i dokumentacja urządzenia.",
+      },
+      {
+        question: "Co sprawdzić w domu przed montażem pompy ciepła?",
+        answer:
+          "Moc przyłączeniową i instalację elektryczną, ocieplenie i grzejniki oraz miejsce na zasobnik ciepłej wody. Jako elektrycy z uprawnieniami SEP przygotowujemy też zasilanie pompy.",
+      },
+    ],
+  },
+  "pompy-ciepla-bolkow": {
+    service: "pompy-ciepla",
+    city: "Bolków",
+    title: "Pompy ciepła Bolków – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Bolkowie i wsiach gminy: Kaczorów, Świny, Płonina. Uprawnienia F-Gaz i SEP, 25 lat doświadczenia. Dojazd 20–30 km.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Bolkowie i okolicznych wsiach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Bolków leży na Pogórzu Bolkowskim, wyżej niż Świebodzice, i zimy bywają tu chłodniejsze. Dlatego moc pompy dobieramy do strat ciepła konkretnego budynku, a nie tylko do metrażu.",
+      "W domach jednorodzinnych w Bolkowie i we wsiach gminy, między innymi w Kaczorowie, Świnach, Płoninie, Wierzchosławicach i Lipie, pompa ciepła najczęściej zastępuje stary kocioł na węgiel lub drewno.",
+      "Przy kamienicach w zabytkowym centrum, pod zamkiem, jednostkę zewnętrzną ustawiamy od podwórza. Jeśli budynek jest objęty ochroną konserwatorską, jej miejsce uzgadniamy z konserwatorem przed zamówieniem pompy.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Bolkowa z montażem i serwisem?",
+        answer:
+          "Tak. Bolków leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do wsi gminy Bolków, do Dobromierza i Kamiennej Góry.",
+      },
+      {
+        question: "Starszy dom z grzejnikami pod Bolkowem: czy pompa ciepła ma sens?",
+        answer:
+          "Ma, ale trzeba to policzyć. Grzejniki potrzebują cieplejszej wody niż podłogówka, a im wyższa temperatura zasilania, tym więcej prądu zużywa pompa. Pomaga ocieplenie domu i większe grzejniki.",
+      },
+      {
+        question: "Czy na mrozy potrzebna jest grzałka?",
+        answer:
+          "Większość powietrznych pomp ciepła ma wbudowaną grzałkę elektryczną, która wspiera pompę w największe mrozy. Przy dobrze dobranej mocy pracuje tylko przez niewielką część sezonu.",
+      },
+    ],
+  },
+  "pompy-ciepla-boguszow-gorce": {
+    service: "pompy-ciepla",
+    city: "Boguszów-Gorce",
+    title: "Pompy ciepła Boguszów-Gorce – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Boguszowie-Gorcach. Moc dobrana do górskiego klimatu i długiego sezonu grzewczego. Uprawnienia F-Gaz i SEP, dojazd 20–30 km.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Boguszowie-Gorcach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Boguszów-Gorce leży wysoko w Górach Wałbrzyskich, więc zimy są tu dłuższe i mroźniejsze niż w Świdnicy czy Świebodzicach. Moc pompy dobieramy do strat ciepła budynku i do niskich temperatur zewnętrznych, żeby grzałka włączała się jak najrzadziej.",
+      "W wielu domach w Boguszowie, Gorcach, Kuźnicach Świdnickich i Starym Lesieńcu grzeje się jeszcze węglem. Uchwała antysmogowa dla Dolnego Śląska od 1 lipca 2028 r. zakaże używania kotłów klasy 3 i 4, więc wymianę warto zaplanować wcześniej.",
+      "Jednostkę zewnętrzną stawiamy na podstawie lub wspornikach ponad pokrywą śnieżną, z wolnym odpływem skroplin. Przy pracy w mrozie pompa się odszrania i woda nie może zamarzać pod urządzeniem.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Boguszowa-Gorc z montażem i serwisem?",
+        answer:
+          "Tak, do wszystkich dzielnic. Boguszów-Gorce leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do Wałbrzycha i Jedliny-Zdroju.",
+      },
+      {
+        question: "Czy pompa ciepła poradzi sobie z zimą w Boguszowie-Gorcach?",
+        answer:
+          "Tak. Powietrzne pompy ciepła grzeją także przy kilkunastu stopniach mrozu, ale im zimniej, tym niższa sprawność. W górach liczy się dobór mocy do budynku i dobre ocieplenie, a w skrajnie zimne dni pompę wspiera grzałka.",
+      },
+      {
+        question: "Stary dom z grzejnikami w górach: od czego zacząć?",
+        answer:
+          "Od ocieplenia i sprawdzenia grzejników. Im lepiej ocieplony dom, tym niższa temperatura wody wystarcza do ogrzania i tym mniej prądu zużywa pompa. Liczymy straty ciepła i dopiero wtedy dobieramy urządzenie.",
+      },
+    ],
+  },
+  "pompy-ciepla-jedlina-zdroj": {
+    service: "pompy-ciepla",
+    city: "Jedlina-Zdrój",
+    title: "Pompy ciepła Jedlina-Zdrój – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Jedlinie-Zdroju: domy, wille i pensjonaty. Ogrzewanie bez dymu w uzdrowisku. Uprawnienia F-Gaz i SEP, dojazd 20–30 km.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Jedlinie-Zdroju. Uzdrowisko leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Dla dolnośląskich uzdrowisk sejmik województwa przyjął osobną, ostrzejszą uchwałę antysmogową. Przed wyborem ogrzewania warto sprawdzić jej aktualne wymagania. Pompa ciepła nie spala paliwa na miejscu, więc nie emituje dymu ani pyłu.",
+      "Jedlina-Zdrój leży wysoko, na styku Gór Wałbrzyskich i Gór Sowich, a sezon grzewczy trwa tu dłużej niż na nizinach. Moc pompy liczymy ze strat ciepła budynku, a nie z metrażu.",
+      "W willach i pensjonatach z grubymi murami i wysokimi pomieszczeniami jednostkę zewnętrzną ustawiamy od ogrodu, z dala od ulicy i okien gości. Jeśli budynek jest w ewidencji zabytków, miejsce uzgadniamy z konserwatorem przed zamówieniem pompy.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Jedliny-Zdroju z montażem i serwisem?",
+        answer:
+          "Tak. Jedlina-Zdrój leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do Wałbrzycha, Boguszowa-Gorc i Szczawna-Zdroju.",
+      },
+      {
+        question: "Pensjonat w Jedlinie-Zdroju: czy pompa ciepła wystarczy na ciepłą wodę dla gości?",
+        answer:
+          "Tak, jeśli zasobnik i moc pompy są dobrane do liczby pokoi i godzin, w których goście biorą prysznic. Przy większym zużyciu stosuje się większy zasobnik albo dwie pompy pracujące razem.",
+      },
+      {
+        question: "Czy pompa ciepła jest głośna?",
+        answer:
+          "Jednostka zewnętrzna pracuje mniej więcej tak głośno jak klimatyzator. W uzdrowisku ustawiamy ją z dala od okien sypialni i granicy działki, a przy domach blisko sąsiadów wybieramy cichsze modele.",
+      },
+    ],
+  },
+  "pompy-ciepla-marcinowice": {
+    service: "pompy-ciepla",
+    city: "Marcinowice",
+    title: "Pompy ciepła Marcinowice – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Marcinowicach i wsiach gminy. Nowe domy z podłogówką i wymiana kotłów. Uprawnienia F-Gaz i SEP, 25 lat doświadczenia.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Marcinowicach i we wsiach gminy Marcinowice. Gmina leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Gmina Marcinowice leży na równinie między Świdnicą a Ślężą, gdzie zimy są łagodniejsze niż w górach. To dobre warunki dla powietrznej pompy ciepła: im cieplej na zewnątrz, tym mniej prądu zużywa.",
+      "W nowych domach pompę najlepiej połączyć z ogrzewaniem podłogowym. Wykonujemy jedno i drugie, razem z zasilaniem elektrycznym, więc całość robi jedna firma.",
+      "Dojeżdżamy do Marcinowic i do wsi gminy, między innymi do Wir, Zebrzydowa, Szczepanowa, Kraskowa, Strzelec, Mysłakowa, Gruszowa, Kątek, Białej, Gola Świdnickiej i Tworzyjanowa.",
+      "W starszych domach pompa ciepła najczęściej zastępuje kocioł na węgiel. Uchwała antysmogowa dla Dolnego Śląska od 1 lipca 2028 r. zakaże używania kotłów klasy 3 i 4.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Marcinowic z montażem i serwisem?",
+        answer:
+          "Tak. Marcinowice leżą w strefie 20–30 km od siedziby w Świebodzicach. Jedziemy przez Świdnicę, gdzie także montujemy i serwisujemy pompy.",
+      },
+      {
+        question: "Nowy dom w gminie Marcinowice: kiedy zaplanować pompę ciepła?",
+        answer:
+          "Najlepiej na etapie projektu albo stanu surowego. Wtedy można od razu przewidzieć ogrzewanie podłogowe, miejsce na zasobnik ciepłej wody i jednostkę zewnętrzną oraz zasilanie elektryczne.",
+      },
+      {
+        question: "Mam fotowoltaikę. Czy warto połączyć ją z pompą ciepła?",
+        answer:
+          "Tak, bo pompa ciepła zużywa prąd, który częściowo można wyprodukować samemu. Panele dają jednak najwięcej energii latem, a pompa pobiera najwięcej zimą, więc fotowoltaika pokrywa tylko część rocznego zużycia.",
+      },
+    ],
+  },
+  "pompy-ciepla-kamienna-gora": {
+    service: "pompy-ciepla",
+    city: "Kamienna Góra",
+    title: "Pompy ciepła Kamienna Góra – montaż i serwis | Klimax",
+    description:
+      "Dobór, montaż i serwis pomp ciepła w Kamiennej Górze i okolicy: Krzeszów, Pisarzowice, Czadrów. Moc dobrana do mroźnych zim. Uprawnienia F-Gaz i SEP.",
+    lead: "Dobieramy, montujemy i serwisujemy pompy ciepła w Kamiennej Górze i okolicznych wsiach. Miasto leży w strefie 20–30 km od naszej siedziby w Świebodzicach.",
+    local: [
+      "Kamienna Góra leży w kotlinie nad Bobrem, otoczonej górami. W kotlinach zimą zalega chłodne powietrze, a mrozy bywają silniejsze niż na Przedgórzu Sudeckim, dlatego moc pompy liczymy ze strat ciepła budynku i dobieramy ją z myślą o najzimniejszych dniach.",
+      "Dojeżdżamy do Kamiennej Góry i do wsi gminy, między innymi do Krzeszowa, Pisarzowic, Czadrowa, Jawiszowa, Olszyn, Raszowa i Czarnowa. W wielu takich domach pompa zastępuje kocioł na węgiel lub drewno.",
+      "Uchwała antysmogowa dla Dolnego Śląska od 1 lipca 2028 r. zakaże używania kotłów klasy 3 i 4. Wymianę warto zaplanować wcześniej, bo przed terminem chętnych na montaż będzie najwięcej.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Kamiennej Góry z montażem i serwisem?",
+        answer:
+          "Tak. Kamienna Góra leży w strefie 20–30 km od siedziby w Świebodzicach. Dojeżdżamy też do okolicznych wsi i do Bolkowa.",
+      },
+      {
+        question: "Czy pompa ciepła wystarczy na mrozy w Kamiennej Górze?",
+        answer:
+          "Tak, jeśli moc jest dobrana do budynku. Powietrzne pompy ciepła grzeją przy kilkunastu stopniach mrozu, a w największe mrozy wspiera je wbudowana grzałka. Przy dobrym doborze grzałka pracuje tylko przez kilka dni w roku.",
+      },
+      {
+        question: "Dom na wsi pod Kamienną Górą: pompa ciepła czy kocioł na pellet?",
+        answer:
+          "Pompa nie wymaga komina, składu opału ani dosypywania paliwa, a w dobrze ocieplonym domu zwykle jest tańsza w eksploatacji. Kocioł na pellet sprawdza się w słabo ocieplonych budynkach z wysokotemperaturowymi grzejnikami. Porównujemy oba warianty dla konkretnego domu.",
       },
     ],
   },
