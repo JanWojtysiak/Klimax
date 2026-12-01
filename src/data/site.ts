@@ -12,7 +12,7 @@ export const site = {
   region: "dolnośląskie",
   country: "PL",
   radiusKm: 30,
-  googleProfile: "https://share.google/bMGKr4sxN0ktZ6v3E",
+  googleProfile: "https://maps.google.com/?cid=12363478669242272613",
   hours: "Poniedziałek–piątek, 8:00–17:00",
   opens: "08:00",
   closes: "17:00",

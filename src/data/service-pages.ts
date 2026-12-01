@@ -52,10 +52,10 @@ export const servicePages: Record<string, ServicePage> = {
     ],
   },
   klimatyzacja: {
-    title: "Klimatyzacja Świebodzice – montaż i serwis | Klimax",
+    title: "Klimatyzacja Świebodzice – montaż, serwis i przeglądy | Klimax",
     description:
-      "Montaż i przeglądy klimatyzacji z doborem mocy do metrażu. Certyfikat F-Gaz, 25 lat doświadczenia. Świebodzice, Świdnica, Wałbrzych i okolice do 30 km.",
-    lead: "Montujemy klimatyzację i robimy jej przeglądy w Świebodzicach, Świdnicy, Wałbrzychu i okolicy do 30 km. Moc dobieramy do metrażu i nasłonecznienia.",
+      "Klimatyzacja w Świebodzicach: dobór, montaż, serwis i przeglądy klimatyzatorów split i multisplit. Lokalna firma z ul. Piasta, certyfikat F-Gaz, 25 lat doświadczenia.",
+    lead: "Klimax Robert Wojtysiak to firma ze Świebodzic, która dobiera, montuje i serwisuje klimatyzację w domach, mieszkaniach i firmach. Pracujemy w Świebodzicach, Świdnicy, Wałbrzychu i okolicy do 30 km. Moc dobieramy do metrażu i nasłonecznienia.",
     scope: [
       "Dobór mocy do metrażu i nasłonecznienia",
       "Montaż jednostki wewnętrznej i zewnętrznej",
@@ -65,6 +65,16 @@ export const servicePages: Record<string, ServicePage> = {
     ],
     brands: true,
     faq: [
+      {
+        question: "Kto montuje klimatyzację w Świebodzicach?",
+        answer:
+          "Klimax Robert Wojtysiak, ul. Piasta 32/5, 58-160 Świebodzice, tel. +48 601 573 887. Dobieramy, montujemy i serwisujemy klimatyzatory split i multisplit w domach, mieszkaniach i firmach. Mamy certyfikat F-Gaz, uprawnienia SEP i 25 lat doświadczenia, a w Świebodzicach jesteśmy na miejscu, więc nie doliczamy dalekiego dojazdu.",
+      },
+      {
+        question: "Od czego zależy cena montażu klimatyzacji?",
+        answer:
+          "Od mocy i marki klimatyzatora, długości trasy chłodniczej między jednostkami, sposobu odprowadzenia skroplin, miejsca montażu jednostki zewnętrznej (ściana, balkon, grunt, dach) i podłączenia zasilania. Dokładną cenę podamy podczas rozmowy.",
+      },
       {
         question: "Jaka moc klimatyzatora na ile metrów?",
         answer:

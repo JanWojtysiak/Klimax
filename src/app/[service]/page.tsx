@@ -55,7 +55,7 @@ export default async function ServicePage({ params }: Props) {
           "@graph": [
             {
               "@type": "Service",
-              name: cityPage ? heading : service.name,
+              name: heading,
               serviceType: service.name,
               description: page.description,
               url,

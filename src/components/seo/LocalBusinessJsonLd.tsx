@@ -9,6 +9,7 @@ export function LocalBusinessJsonLd() {
     "@type": "HVACBusiness",
     "@id": `${site.url}/#business`,
     name: `${site.name} ${site.owner}`,
+    alternateName: [site.name, `${site.name} ${site.city}`],
     url: site.url,
     image: `${site.url}/instalator.png`,
     logo: `${site.url}/icon.png`,
@@ -17,6 +18,10 @@ export function LocalBusinessJsonLd() {
     email: site.email,
     taxID: site.nip,
     founder: { "@type": "Person", name: site.owner },
+    hasCredential: ["Certyfikat F-Gaz", "Uprawnienia SEP 1, 2 i 3"].map((name) => ({
+      "@type": "EducationalOccupationalCredential",
+      name,
+    })),
     address: {
       "@type": "PostalAddress",
       streetAddress: site.street,
