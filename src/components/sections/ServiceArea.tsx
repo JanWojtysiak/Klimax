@@ -41,13 +41,13 @@ export function ServiceArea({ texts }: { texts: Texts }) {
                 >
                   {band.range}
                 </p>
-                <ul className="caption flex flex-wrap gap-x-5 text-xs sm:text-sm">
+                <ul className="flex flex-wrap gap-2.5">
                   {band.towns.map((town, index) => {
                     const links = townLinks(town);
                     const id = `town-${band.ring}-${index}`;
                     if (!links.length) {
                       return (
-                        <li key={town} className="py-2.5">
+                        <li key={town} className="ink-btn px-3.5 py-2 text-lg leading-none opacity-70 sm:text-xl">
                           {town}
                         </li>
                       );
@@ -58,9 +58,12 @@ export function ServiceArea({ texts }: { texts: Texts }) {
                           type="button"
                           popoverTarget={id}
                           style={{ anchorName: `--${id}` }}
-                          className="town-btn caption cursor-pointer py-2.5 underline decoration-1 underline-offset-4 hover:decoration-2"
+                          className="town-btn ink-btn cursor-pointer gap-2.5 border-2 border-current px-3.5 py-2 text-lg leading-none sm:text-xl"
                         >
                           {town}
+                          <span aria-hidden="true" className="town-caret text-[0.6em]">
+                            ▼
+                          </span>
                         </button>
                         <div
                           id={id}

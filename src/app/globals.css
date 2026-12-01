@@ -153,6 +153,19 @@ body {
   outline-color: currentColor;
 }
 
+.town-btn:hover,
+li:has(> :popover-open) > .town-btn {
+  background: color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.town-caret {
+  transition: transform 160ms linear;
+}
+
+li:has(> :popover-open) .town-caret {
+  transform: rotate(180deg);
+}
+
 .town-menu {
   margin: auto;
 }
